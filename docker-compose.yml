@@ -1,7 +1,7 @@
 services:
   hrsystems:
     # Use your Docker image name here
-    image: goswamirohit/hrsystems:v2
+    image: goswamirohit/hrsystems:v1
     container_name: hrsystems
     restart: unless-stopped
     ports:
