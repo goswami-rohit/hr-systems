@@ -1,0 +1,12 @@
+services:
+  hrsystems:
+    # Use your Docker image name here
+    image: goswamirohit/hrsystems:v2
+    container_name: hrsystems
+    restart: unless-stopped
+    ports:
+      - "55009:3000"
+
+    # env_file:
+    #   - .env.production
+      
